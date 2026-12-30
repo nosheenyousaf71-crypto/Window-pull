@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Source photos and generated images
+*.NEF
+/jpg/
+/debug/
+/output/
+/final.jpg
